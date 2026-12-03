@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Anima Arena Starter Roster</title>
-<meta name="description" content="The ten starter characters of Anima Arena and each one's ten elemental fusion forms.">
+<meta name="description" content="Twenty characters from Anima Arena, two for each element, and each one's ten elemental fusion forms.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23150f2a'/%3E%3Cpath d='M9 27V14a7 7 0 0 1 14 0v13z' fill='%23b78aff' stroke='%23e6bd62' stroke-width='1.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,14 +16,14 @@
   [hidden] { display: none !important; }
 </style>
 <style>
-  /* Layout: a roster strip of ten arched miniatures across the top, one per character, in the
-     same element order the fusion slots use. Below it, the chosen character's court: the base
+  /* Layout: a roster of arched miniatures across the top, one column per element in the same
+     order the fusion slots use, two characters to a column. Below it, the chosen character's court: the base
      form in the centre and ten fusion forms in two staggered wings. Each character keeps its
      own ground and accent, so choosing one re-themes the whole page. */
   :root {
     --display: "IM Fell Double Pica", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
     --label: "Figtree", "Segoe UI", system-ui, sans-serif;
-    --nav-h: 12.75rem;
+    --nav-h: 18.75rem;
   }
   /* Pyrrha: She is white dresses and red-to-gold fire in every form, so the ground is a cool soot slate, the opposite of her flame, with drifting embers and an ember-gold accent. One deliberate look, no second theme. */
   :root, :root.t-pyrrha {
@@ -57,6 +57,40 @@
     --shadow: #b3b9dc;
     --holy: #fff0b8;
     --unholy: #e05ce0;
+    --base: var(--fire);
+  }
+  /* Jarrik: He wears black in nearly every form, so a dark ground swallows him. The ground is a cool mid grey-green, like weathered bronze, which his black robes, red blade and orange fire all read against, with drifting cinders and a blade-crimson accent. One deliberate look, no second theme. */
+  :root.t-jarrik {
+    color-scheme: light;
+    --ground: #8c9f92;
+    --ground-2: #a9b8ad;
+    --edge: #6f8376;
+    --ink: #101a16;
+    --muted: #24302b;
+    --accent: #6f0e1a;
+    --glow: #b0bfb3;
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: #c8d4ca;
+    --cast: rgb(16 28 22 / .4);
+    --backdrop: rgb(12 20 16 / .72);
+    --tint-top: 46%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.6;
+    --speck-a: #ff8a3d;
+    --speck-b: #c2410c;
+    --hover: saturate(1.35) brightness(1.04);
+    --fire: #c2410c;
+    --ice: #1f6fa8;
+    --wind: #17694c;
+    --lightning: #f2c230;
+    --water: #0f6480;
+    --earth: #6b4d1e;
+    --poison: #5b32b8;
+    --shadow: #32365c;
+    --holy: #f3dc86;
+    --unholy: #8a1f8a;
     --base: var(--fire);
   }
   /* Gommar: He is navy, ice blue and white fur in every form, so the ground is the warm hide brown of a longhouse hearth, the opposite of his cold, with falling snow and an ice-blue accent. One deliberate look, no second theme. */
@@ -93,6 +127,40 @@
     --unholy: #e05ce0;
     --base: var(--ice);
   }
+  /* Keeper: He is pale blue and white in nearly every form, so the ground is the dark brass of a gilt page edge, the opposite of his blues, which also holds his navy and red robes. Pale motes drift like dust in a library and the accent is the ice-blue glow of his tome. One deliberate look, no second theme. */
+  :root.t-keeper {
+    color-scheme: dark;
+    --ground: #7a5c22;
+    --ground-2: #6a4f1b;
+    --edge: #523c12;
+    --ink: #fdf8ea;
+    --muted: #eadfc0;
+    --accent: #bfe6ff;
+    --glow: color-mix(in oklab, #cfeaff 24%, transparent);
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: color-mix(in oklab, #eaf6ff 42%, transparent);
+    --cast: rgb(30 20 4 / .5);
+    --backdrop: rgb(26 18 4 / .78);
+    --tint-top: 45%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.5;
+    --speck-a: #ffffff;
+    --speck-b: #bfe6ff;
+    --hover: brightness(1.3);
+    --fire: #ffa070;
+    --ice: #b4e6ff;
+    --wind: #8ee6b4;
+    --lightning: #ffe066;
+    --water: #8ceeee;
+    --earth: #f0d9a8;
+    --poison: #d2b6ff;
+    --shadow: #c9cfee;
+    --holy: #fff0b8;
+    --unholy: #f48cf4;
+    --base: var(--ice);
+  }
   /* Zephyrex: His forms run from white and silver to near-black, so the ground is a mid-tone open-sky blue that both ends read against. One deliberate look, no second theme. */
   :root.t-zephyrex {
     color-scheme: dark;
@@ -125,6 +193,40 @@
     --shadow: #b9bfe0;
     --holy: #fff0b8;
     --unholy: #e05ce0;
+    --base: var(--wind);
+  }
+  /* Syl: Her blonde hair, blue clothes and white feathers carry every form, so the ground is the deep rose of a desert dusk, which all three read against. Pale grains of sand drift across it and the accent is sun gold. One deliberate look, no second theme. */
+  :root.t-syl {
+    color-scheme: dark;
+    --ground: #a3425c;
+    --ground-2: #8f3850;
+    --edge: #702a3e;
+    --ink: #fff6f2;
+    --muted: #f5d6d8;
+    --accent: #ffdf8a;
+    --glow: color-mix(in oklab, #ffe0b0 26%, transparent);
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: color-mix(in oklab, #fff2dc 44%, transparent);
+    --cast: rgb(48 10 24 / .46);
+    --backdrop: rgb(40 8 20 / .78);
+    --tint-top: 45%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.5;
+    --speck-a: #ffe9b8;
+    --speck-b: #ffffff;
+    --hover: brightness(1.3);
+    --fire: #ffb38a;
+    --ice: #b8e8ff;
+    --wind: #a8f0c8;
+    --lightning: #ffe066;
+    --water: #9af0f0;
+    --earth: #f0d6a0;
+    --poison: #d8c0ff;
+    --shadow: #d0d5f2;
+    --holy: #fff0b8;
+    --unholy: #ffb0ff;
     --base: var(--wind);
   }
   /* Saya: Her purple hair, white coats and black armour run through every form, so the ground is a workshop teal that all three read against and that lets her white and yellow lightning show, with drifting sparks and a lightning-yellow accent. One deliberate look, no second theme. */
@@ -161,6 +263,40 @@
     --unholy: #f07af0;
     --base: var(--lightning);
   }
+  /* Ando-91: His armour is white and his lightning cyan, with a few forms in navy and dark grey, so the ground is a furnace orange, the opposite of that cyan and a nod to the blaze that took his body. Sparks drift across it and the accent is the cyan of his arcs. One deliberate look, no second theme. */
+  :root.t-ando-91 {
+    color-scheme: dark;
+    --ground: #a8481c;
+    --ground-2: #93401a;
+    --edge: #723012;
+    --ink: #fff8f0;
+    --muted: #ffdcc4;
+    --accent: #8ff0ff;
+    --glow: color-mix(in oklab, #b8f4ff 24%, transparent);
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: color-mix(in oklab, #e0fbff 42%, transparent);
+    --cast: rgb(40 14 2 / .5);
+    --backdrop: rgb(34 12 2 / .8);
+    --tint-top: 45%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.55;
+    --speck-a: #b8f4ff;
+    --speck-b: #ffe066;
+    --hover: brightness(1.3);
+    --fire: #ffc49a;
+    --ice: #b4e8ff;
+    --wind: #a4f0c6;
+    --lightning: #ffe066;
+    --water: #8ff0f0;
+    --earth: #f2dcae;
+    --poison: #dcc4ff;
+    --shadow: #d4d9f4;
+    --holy: #fff0b8;
+    --unholy: #ffa8ff;
+    --base: var(--lightning);
+  }
   /* The River Daughter: She is blue in every form, so a blue ground would swallow her. The ground is the warm sand of a riverbank, which is the opposite of her blues and still holds her white dresses and foam, with a deep river-blue accent. One deliberate look, no second theme. */
   :root.t-river-daughter {
     color-scheme: light;
@@ -193,6 +329,40 @@
     --shadow: #4b4f78;
     --holy: #b08a1c;
     --unholy: #b032b0;
+    --base: var(--water);
+  }
+  /* Zev'kir: He is blue and teal in most forms, with one in black and one in a dark robe, so the ground is reef coral, the opposite of his blues and light enough for the dark forms to stand out. Pale bubbles rise across it and the accent is the deep blue of the abyss. One deliberate look, no second theme. */
+  :root.t-zevkir {
+    color-scheme: light;
+    --ground: #d9826e;
+    --ground-2: #e59a86;
+    --edge: #b9624f;
+    --ink: #101c2e;
+    --muted: #2c3447;
+    --accent: #0a2f66;
+    --glow: #eaa593;
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: #f2b9a8;
+    --cast: rgb(70 24 14 / .36);
+    --backdrop: rgb(18 16 30 / .72);
+    --tint-top: 46%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.5;
+    --speck-a: #ffffff;
+    --speck-b: #bfeaff;
+    --hover: saturate(1.35) brightness(1.04);
+    --fire: #8a1f0a;
+    --ice: #1f5f96;
+    --wind: #14604a;
+    --lightning: #ffe98a;
+    --water: #0c5c7a;
+    --earth: #5e4018;
+    --poison: #5330b0;
+    --shadow: #2c3058;
+    --holy: #fff6d2;
+    --unholy: #7a1880;
     --base: var(--water);
   }
   /* Gaia: Her forms are mostly greens with soft glows, so the ground is deep forest and the specks read as fireflies. One deliberate dark look, no light theme. */
@@ -229,6 +399,40 @@
     --unholy: #e05ce0;
     --base: var(--earth);
   }
+  /* Roland: He is bare skin, fur and brown leather in most forms, so the ground is the cool blue-grey of pit stone, the opposite of those warm tones. Dust hangs in the air and the accent is the ochre of arena sand. One deliberate look, no second theme. */
+  :root.t-roland {
+    color-scheme: dark;
+    --ground: #5a6a7e;
+    --ground-2: #4e5d70;
+    --edge: #3c4958;
+    --ink: #fbf8f2;
+    --muted: #dde3ea;
+    --accent: #f2c078;
+    --glow: color-mix(in oklab, #ffe2b0 24%, transparent);
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: color-mix(in oklab, #fff1d8 42%, transparent);
+    --cast: rgb(12 18 26 / .5);
+    --backdrop: rgb(10 16 24 / .78);
+    --tint-top: 45%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.45;
+    --speck-a: #f2d9a8;
+    --speck-b: #ffffff;
+    --hover: brightness(1.3);
+    --fire: #ffa37a;
+    --ice: #9adfff;
+    --wind: #8ee6b4;
+    --lightning: #ffe066;
+    --water: #7ee8e8;
+    --earth: #ecc98a;
+    --poison: #cfb0ff;
+    --shadow: #d2d8f4;
+    --holy: #fff0b8;
+    --unholy: #f58af5;
+    --base: var(--earth);
+  }
   /* Titania: A fairy court at night: deep violet ground, starlight specks and a gold rim. Values copied from the hand-written Titania page. */
   :root.t-titania {
     color-scheme: dark;
@@ -263,6 +467,40 @@
     --unholy: #e05ce0;
     --base: var(--poison);
   }
+  /* Hector: A white lab coat and mint-green hair run through every form, so the ground is a deep cobalt, like laboratory glass, that makes both glow and sets off his green, purple and orange mixtures. Small bubbles drift up it and the accent is the mint of his hair. One deliberate look, no second theme. */
+  :root.t-hector {
+    color-scheme: dark;
+    --ground: #23408f;
+    --ground-2: #1d377c;
+    --edge: #152a62;
+    --ink: #f6f9ff;
+    --muted: #cfd9f2;
+    --accent: #a6f0c4;
+    --glow: color-mix(in oklab, #b8ffd8 22%, transparent);
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: color-mix(in oklab, #e4fff0 42%, transparent);
+    --cast: rgb(6 12 36 / .5);
+    --backdrop: rgb(6 12 36 / .8);
+    --tint-top: 45%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.5;
+    --speck-a: #a6f0c4;
+    --speck-b: #d8b8ff;
+    --hover: brightness(1.3);
+    --fire: #ff9a66;
+    --ice: #9adfff;
+    --wind: #8ee6b4;
+    --lightning: #ffe066;
+    --water: #7ee8e8;
+    --earth: #dcbc7c;
+    --poison: #cdb0ff;
+    --shadow: #c4caec;
+    --holy: #fff0b8;
+    --unholy: #f58af5;
+    --base: var(--poison);
+  }
   /* Laria: Her outfits are dark, so the ground is pale moonlit mist and every figure casts a shadow on it, rimmed in her cloak-lining crimson. Values copied from the hand-written Laria page. */
   :root.t-laria {
     color-scheme: light;
@@ -294,6 +532,40 @@
     --poison: #7d4fd6;
     --shadow: #4b4f78;
     --holy: #d9b84a;
+    --unholy: #b032b0;
+    --base: var(--shadow);
+  }
+  /* Xyris: He is deep blue, navy and black in every form, so a dark ground would swallow him. The ground is the pale gold of first light, the opposite of his blues, the moment between sleep and waking. Blue motes drift like his butterflies and the accent is a dream indigo. One deliberate light look, no dark theme. */
+  :root.t-xyris {
+    color-scheme: light;
+    --ground: #e0c887;
+    --ground-2: #ecdba8;
+    --edge: #bfa35c;
+    --ink: #141a3a;
+    --muted: #474a63;
+    --accent: #2a2f8f;
+    --glow: #f1e3b9;
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: #f7edcf;
+    --cast: rgb(50 40 10 / .32);
+    --backdrop: rgb(16 18 40 / .72);
+    --tint-top: 46%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.5;
+    --speck-a: #ffffff;
+    --speck-b: #3f6fd8;
+    --hover: saturate(1.35) brightness(1.04);
+    --fire: #c84a14;
+    --ice: #2a7fba;
+    --wind: #1f7d5a;
+    --lightning: #b07400;
+    --water: #157592;
+    --earth: #7a5626;
+    --poison: #7d4fd6;
+    --shadow: #4b4f78;
+    --holy: #9a7410;
     --unholy: #b032b0;
     --base: var(--shadow);
   }
@@ -331,6 +603,40 @@
     --unholy: #e05ce0;
     --base: var(--holy);
   }
+  /* Taryn: Gold armour, blond hair and white steel carry almost every form, so the ground is an imperial purple, the opposite of gold, that also holds his two dark suits of armour. White and pale blue motes drift across it and the accent is the gold of his plate. One deliberate look, no second theme. */
+  :root.t-taryn {
+    color-scheme: dark;
+    --ground: #432a78;
+    --ground-2: #382267;
+    --edge: #2a1850;
+    --ink: #fdf8ec;
+    --muted: #ddd3ee;
+    --accent: #f6d57e;
+    --glow: color-mix(in oklab, #ffe6a8 26%, transparent);
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: color-mix(in oklab, #fff6dc 45%, transparent);
+    --cast: rgb(16 6 36 / .5);
+    --backdrop: rgb(14 6 32 / .8);
+    --tint-top: 45%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.5;
+    --speck-a: #ffffff;
+    --speck-b: #9cc4ff;
+    --hover: brightness(1.3);
+    --fire: #ff9a66;
+    --ice: #9adfff;
+    --wind: #8ee6b4;
+    --lightning: #ffe066;
+    --water: #52d6d6;
+    --earth: #cda767;
+    --poison: #d6bcff;
+    --shadow: #c4caec;
+    --holy: #fff0b8;
+    --unholy: #f58af5;
+    --base: var(--holy);
+  }
   /* The Black Knight: His armour is black in most forms, so the ground is pale ash with drifting cinders and the accent is the crimson of his cape. His base art is square, so the centre column is wider and its window squarer than on the other pages. One deliberate light look, no dark theme. */
   :root.t-black-knight {
     color-scheme: light;
@@ -365,6 +671,40 @@
     --unholy: #b032b0;
     --base: var(--unholy);
   }
+  /* Maggie: Her robes are navy or black in most forms, so a dark ground would swallow her. The ground is a sickly marsh green, the colour of her concoctions, which her dark robes, white hair and crimson thorns all read against. Red petals drift across it and the accent is thorn crimson. One deliberate look, no second theme. */
+  :root.t-maggie {
+    color-scheme: light;
+    --ground: #9aa24f;
+    --ground-2: #afb669;
+    --edge: #7a8236;
+    --ink: #141a12;
+    --muted: #2c3320;
+    --accent: #6a0a24;
+    --glow: #b9c078;
+    --glow-size: 40rem 38rem;
+    --glow-y: 36rem;
+    --halo: #cdd292;
+    --cast: rgb(24 30 8 / .4);
+    --backdrop: rgb(14 18 8 / .76);
+    --tint-top: 46%;
+    --tint-bottom: 14%;
+    --plate-ground: var(--ground-2);
+    --speck-o: 0.5;
+    --speck-a: #c2264a;
+    --speck-b: #f4f6d8;
+    --hover: saturate(1.35) brightness(1.04);
+    --fire: #b83a08;
+    --ice: #1a5f96;
+    --wind: #0f5a40;
+    --lightning: #ffe98a;
+    --water: #0c5c7a;
+    --earth: #5a3c14;
+    --poison: #5330b0;
+    --shadow: #2c3058;
+    --holy: #fff3c4;
+    --unholy: #7a1880;
+    --base: var(--unholy);
+  }
 
   body {
     background:
@@ -391,21 +731,46 @@
     background-size: 233px 197px, 311px 271px, 419px 367px;
   }
 
-  /* Roster: ten miniatures of the same arched window the cards use. */
+  /* Roster: miniatures of the same arched window the cards use. Each column is one element:
+     its label, then the two characters of that element. */
   .roster {
     position: relative;
     max-width: 1500px;
     margin: 0 auto clamp(1rem, 2.5vw, 2rem);
-    display: flex;
-    gap: clamp(0px, .5vw, 8px);
+    display: grid;
+    grid-template-rows: auto auto auto;
+    grid-auto-flow: column;
+    grid-auto-columns: 6.4rem;
+    justify-content: safe center;
+    column-gap: clamp(0px, .5vw, 8px);
+    row-gap: 2px;
     overflow-x: auto;
     padding: 6px 2px 8px;
     scrollbar-width: thin;
   }
+  .col-el {
+    justify-self: center;
+    display: inline-flex;
+    align-items: center;
+    gap: .35em;
+    padding-bottom: .1rem;
+    font-size: .62rem;
+    font-weight: 600;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--muted);
+  }
+  .col-el::before {
+    content: "";
+    width: .6em;
+    height: .6em;
+    border-radius: 50%;
+    background: var(--el);
+  }
   .who {
     --el: var(--base);
-    flex: 0 0 auto;
-    width: 6.4rem;
+    min-width: 0;
     display: grid;
     justify-items: center;
     align-content: start;
@@ -418,10 +783,8 @@
     font: inherit;
     cursor: pointer;
   }
-  .who:first-child { margin-left: auto; }
-  .who:last-child { margin-right: auto; }
   .who:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-  .mini { position: relative; display: block; width: 4.1rem; aspect-ratio: 832 / 1216; }
+  .mini { position: relative; display: block; width: 3.3rem; aspect-ratio: 832 / 1216; }
   .mini::before {
     content: "";
     position: absolute;
@@ -661,7 +1024,7 @@
   @media (max-width: 759px) {
     .court { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .form.lead { max-width: 300px; }
-    .who { width: 4.9rem; }
+    .roster { grid-auto-columns: 4.9rem; }
     .mini { width: 3rem; }
     .who-name { font-size: .92rem; }
     .pager .hint { order: -1; flex-basis: 100%; }
@@ -729,45 +1092,95 @@
 <p class="site">Anima Arena <b>Starter Roster</b></p>
 
 <nav class="roster" aria-label="Characters">
+  <span class="col-el" style="--el: var(--fire)">Fire</span>
   <button class="who" type="button" data-char="pyrrha" style="--el: var(--fire)" aria-current="true">
     <span class="mini"><img src="art/pyrrha/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">Pyrrha</span>
   </button>
+  <button class="who" type="button" data-char="jarrik" style="--el: var(--fire)">
+    <span class="mini"><img src="art/jarrik/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Jarrik</span>
+  </button>
+  <span class="col-el" style="--el: var(--ice)">Ice</span>
   <button class="who" type="button" data-char="gommar" style="--el: var(--ice)">
     <span class="mini"><img src="art/gommar/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">Gommar</span>
   </button>
+  <button class="who" type="button" data-char="keeper" style="--el: var(--ice)">
+    <span class="mini"><img src="art/keeper/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Keeper</span>
+  </button>
+  <span class="col-el" style="--el: var(--wind)">Wind</span>
   <button class="who" type="button" data-char="zephyrex" style="--el: var(--wind)">
     <span class="mini"><img src="art/zephyrex/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">Zephyrex</span>
   </button>
+  <button class="who" type="button" data-char="syl" style="--el: var(--wind)">
+    <span class="mini"><img src="art/syl/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Syl</span>
+  </button>
+  <span class="col-el" style="--el: var(--lightning)">Lightning</span>
   <button class="who" type="button" data-char="saya" style="--el: var(--lightning)">
     <span class="mini"><img src="art/saya/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">Saya</span>
   </button>
+  <button class="who" type="button" data-char="ando-91" style="--el: var(--lightning)">
+    <span class="mini"><img src="art/ando-91/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Ando-91</span>
+  </button>
+  <span class="col-el" style="--el: var(--water)">Water</span>
   <button class="who" type="button" data-char="river-daughter" style="--el: var(--water)">
     <span class="mini"><img src="art/river-daughter/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">River Daughter</span>
   </button>
+  <button class="who" type="button" data-char="zevkir" style="--el: var(--water)">
+    <span class="mini"><img src="art/zevkir/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Zev&#x27;kir</span>
+  </button>
+  <span class="col-el" style="--el: var(--earth)">Earth</span>
   <button class="who" type="button" data-char="gaia" style="--el: var(--earth)">
     <span class="mini"><img src="art/gaia/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">Gaia</span>
   </button>
+  <button class="who" type="button" data-char="roland" style="--el: var(--earth)">
+    <span class="mini"><img src="art/roland/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Roland</span>
+  </button>
+  <span class="col-el" style="--el: var(--poison)">Poison</span>
   <button class="who" type="button" data-char="titania" style="--el: var(--poison)">
     <span class="mini"><img src="art/titania/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">Titania</span>
   </button>
+  <button class="who" type="button" data-char="hector" style="--el: var(--poison)">
+    <span class="mini"><img src="art/hector/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Hector</span>
+  </button>
+  <span class="col-el" style="--el: var(--shadow)">Shadow</span>
   <button class="who" type="button" data-char="laria" style="--el: var(--shadow)">
     <span class="mini"><img src="art/laria/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">Laria</span>
   </button>
+  <button class="who" type="button" data-char="xyris" style="--el: var(--shadow)">
+    <span class="mini"><img src="art/xyris/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Xyris</span>
+  </button>
+  <span class="col-el" style="--el: var(--holy)">Holy</span>
   <button class="who" type="button" data-char="ayana" style="--el: var(--holy)">
     <span class="mini"><img src="art/ayana/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">Ayana</span>
   </button>
+  <button class="who" type="button" data-char="taryn" style="--el: var(--holy)">
+    <span class="mini"><img src="art/taryn/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Taryn</span>
+  </button>
+  <span class="col-el" style="--el: var(--unholy)">Unholy</span>
   <button class="who" type="button" data-char="black-knight" style="--el: var(--unholy)">
     <span class="mini"><img src="art/black-knight/thumb.webp" width="128" height="187" alt=""></span>
     <span class="who-name">Black Knight</span>
+  </button>
+  <button class="who" type="button" data-char="maggie" style="--el: var(--unholy)">
+    <span class="mini"><img src="art/maggie/thumb.webp" width="128" height="187" alt=""></span>
+    <span class="who-name">Maggie</span>
   </button>
 </nav>
 
@@ -838,6 +1251,78 @@
       </button>
       <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
         <span class="plate"><img src="art/pyrrha/devil.webp" width="832" height="1216" alt="Pyrrha grey-skinned with black horns and a wide grin, broken chains hanging from her wrists and a flame above each hand"></span>
+        <span class="name">Devil</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
+  <section class="stage" id="s-jarrik" data-char="jarrik" data-name="Jarrik" data-full="Jarrik" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/jarrik/dragon.webp" width="832" height="1216" alt="Jarrik bare-chested with red dragon wings, a horn, a scaled arm and a tail tipped with flame"></span>
+        <span class="name">Dragon</span>
+        <span class="formula"><span class="el">Fire</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/jarrik/apocalypse.webp" width="832" height="1216" alt="Jarrik in navy robes, ice crystals rising on one side of him and fire swirling on the other"></span>
+        <span class="name">Apocalypse</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/jarrik/mechanic.webp" width="832" height="1216" alt="Jarrik in a white jacket and glasses, crouched on a hoverboard that trails pink light, a glowing blade over his shoulder"></span>
+        <span class="name">Mechanic</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/jarrik/plasma.webp" width="832" height="1216" alt="Jarrik in a blue coat, raising a jagged sword of crackling red and yellow energy"></span>
+        <span class="name">Plasma</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/jarrik/alchemy.webp" width="832" height="1216" alt="Jarrik in a pale robe and dark green hakama, a wide ring of fire circling his body"></span>
+        <span class="name">Alchemy</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Jarrik</span> <span class="epithet">Cinderblade</span></h1>
+      <p class="lede">A demon of pain and misery is sealed within his blade. To keep it dormant, he must feed it with suffering.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/jarrik/full.webp" width="832" height="1216" alt="Jarrik, a dark-haired swordsman in a black kimono with a white sash, holding a red-sheathed katana at his side"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Fire</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/jarrik/sun.webp" width="832" height="1216" alt="Jarrik in black robes with a blazing sun halo behind his head and flames coiling around him"></span>
+        <span class="name">Sun</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/jarrik/brimstone.webp" width="832" height="1216" alt="Jarrik masked and sleeveless in black, a sword on his back, standing in billowing smoke"></span>
+        <span class="name">Brimstone</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/jarrik/ritual.webp" width="832" height="1216" alt="Jarrik hooded behind a red mask in a crimson-lined cloak, holding a scythe with fire burning behind him"></span>
+        <span class="name">Ritual</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/jarrik/judgment.webp" width="832" height="1216" alt="Jarrik in black plate armour with dark feathered wings, holding a glowing red blade upright"></span>
+        <span class="name">Judgment</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/jarrik/devil.webp" width="832" height="1216" alt="Jarrik pale-skinned with horns and a red-marked face, in a dark blue robe with his red sword at his hip"></span>
         <span class="name">Devil</span>
         <span class="formula"><span class="el" style="--c: var(--base)">Fire</span><span class="x">×</span><span class="el">Unholy</span></span>
       </button>
@@ -916,6 +1401,78 @@
     </div>
    </div>
   </section>
+  <section class="stage" id="s-keeper" data-char="keeper" data-name="Keeper" data-full="Keeper" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/keeper/apocalypse.webp" width="832" height="1216" alt="Keeper in a red hooded robe, his face in shadow and his arms folded into his sleeves"></span>
+        <span class="name">Apocalypse</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Ice</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/keeper/crystal.webp" width="832" height="1216" alt="Keeper wearing a gold crown and a dark mantle over a white robe, reading from a blue and gold book"></span>
+        <span class="name">Crystal</span>
+        <span class="formula"><span class="el">Ice</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/keeper/winter.webp" width="832" height="1216" alt="Keeper in earmuffs, a white coat, a pale blue scarf and mittens, holding his book"></span>
+        <span class="name">Winter</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Ice</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/keeper/aurora.webp" width="832" height="1216" alt="Keeper in a pink hood and a rainbow-striped robe, light swirling from a rainbow book"></span>
+        <span class="name">Aurora</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Ice</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/keeper/glacier.webp" width="832" height="1216" alt="Keeper in a bright blue robe, reading his tome among tall shards of ice"></span>
+        <span class="name">Glacier</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Ice</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Keeper</span> <span class="epithet">Steward of Fables</span></h1>
+      <p class="lede">All that has happened and all that will is written on the pages of his tome. He has sworn an oath to tell no story before its time.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/keeper/full.webp" width="832" height="1216" alt="Keeper, a white-bearded old wizard in a pale blue hooded robe with a pack on his back, reading from a glowing blue tome"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Ice</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/keeper/myth.webp" width="832" height="1216" alt="Keeper with antlers rising from the hood of a grey fur-trimmed robe, book in hand"></span>
+        <span class="name">Myth</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Ice</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/keeper/stasis.webp" width="832" height="1216" alt="Keeper in a teal coat over dark clothes, a striped cap and red goggles, reading as he walks"></span>
+        <span class="name">Stasis</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Ice</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/keeper/night.webp" width="832" height="1216" alt="Keeper in a pale grey-blue hooded cloak over dark robes, his face hidden, a dark book held open"></span>
+        <span class="name">Night</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Ice</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/keeper/prism.webp" width="832" height="1216" alt="Keeper in white and gold vestments beneath a golden halo ring, his glowing book scattering gems of light"></span>
+        <span class="name">Prism</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Ice</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/keeper/lich.webp" width="832" height="1216" alt="Keeper in a dark navy robe with a pale skeletal spectre looming behind him and ice breaking at his feet"></span>
+        <span class="name">Lich</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Ice</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
   <section class="stage" id="s-zephyrex" data-char="zephyrex" data-name="Zephyrex" data-full="Zephyrex" hidden>
    <div class="court">
     <div class="wing outer">
@@ -982,6 +1539,78 @@
       </button>
       <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
         <span class="plate"><img data-src="art/zephyrex/ghost.webp" width="832" height="1216" alt="Zephyrex as a pale spectral knight, wreathed in cyan flame and holding a glowing blade"></span>
+        <span class="name">Ghost</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
+  <section class="stage" id="s-syl" data-char="syl" data-name="Syl" data-full="Syl" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/syl/mechanic.webp" width="832" height="1216" alt="Syl crouching in denim overalls with goggles on her head and a tool pouch at her hip"></span>
+        <span class="name">Mechanic</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/syl/winter.webp" width="832" height="1216" alt="Syl in a long blue coat, a goggled cap and pink boots, a white eagle perched at her shoulder"></span>
+        <span class="name">Winter</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/syl/cloud.webp" width="832" height="1216" alt="Syl in a cropped top and dark baggy trousers, holding a tall staff topped with white feathers"></span>
+        <span class="name">Cloud</span>
+        <span class="formula"><span class="el">Wind</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/syl/storm.webp" width="832" height="1216" alt="Syl wreathed in white lightning, her hair flying, a crackling spear in her hand"></span>
+        <span class="name">Storm</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/syl/mist.webp" width="832" height="1216" alt="Syl in a navy kimono with her hair tied up, drawing a sword as mist curls around her"></span>
+        <span class="name">Mist</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Syl</span> <span class="epithet">Heart of Her People</span></h1>
+      <p class="lede">The nomads of the southern deserts choose their leaders not from strength in battle, but by how they connect with the tribe and the animals of the wasteland.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/syl/full.webp" width="832" height="1216" alt="Syl, a blonde girl with blue marks on her face, in a blue fur-trimmed outfit and teal boots, a great eagle perched on her raised arm"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/syl/nomad.webp" width="832" height="1216" alt="Syl in a blue headscarf and layered tribal wraps, a spear held low behind her"></span>
+        <span class="name">Nomad</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/syl/faerie.webp" width="832" height="1216" alt="Syl with translucent fairy wings and fur boots, holding a leaf-wrapped spear"></span>
+        <span class="name">Faerie</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/syl/ninja.webp" width="832" height="1216" alt="Syl masked in black with a long magenta scarf, a hawk at her shoulder and kunai in hand"></span>
+        <span class="name">Ninja</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/syl/angel.webp" width="832" height="1216" alt="Syl in blue and gold armour over a white skirt, with white feathered wings and a halo"></span>
+        <span class="name">Angel</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/syl/ghost.webp" width="832" height="1216" alt="Syl in a white outfit, the pale green spirit of a great eagle rising behind her"></span>
         <span class="name">Ghost</span>
         <span class="formula"><span class="el" style="--c: var(--base)">Wind</span><span class="x">×</span><span class="el">Unholy</span></span>
       </button>
@@ -1060,6 +1689,78 @@
     </div>
    </div>
   </section>
+  <section class="stage" id="s-ando-91" data-char="ando-91" data-name="Ando-91" data-full="Ando-91" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/ando-91/plasma.webp" width="832" height="1216" alt="Ando-91 in white armour with a spiked ice-blue crest, lunging with two glowing blades"></span>
+        <span class="name">Plasma</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Lightning</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/ando-91/aurora.webp" width="832" height="1216" alt="Ando-91 in white and pink armour, sparking inside a haze of rainbow light"></span>
+        <span class="name">Aurora</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Lightning</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/ando-91/storm.webp" width="832" height="1216" alt="Ando-91 in white armour that flickers and breaks apart into cyan static"></span>
+        <span class="name">Storm</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Lightning</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/ando-91/thunder.webp" width="832" height="1216" alt="Ando-91 in navy and orange armour, ringed by arcs of cyan energy"></span>
+        <span class="name">Thunder</span>
+        <span class="formula"><span class="el">Lightning</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/ando-91/current.webp" width="832" height="1216" alt="Ando-91 in white and blue armour with a smooth domed helmet, holding a long cyan energy blade"></span>
+        <span class="name">Current</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Lightning</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Ando-91</span> <span class="epithet">Saved by Science</span></h1>
+      <p class="lede">His body consumed by a passionate blaze, his spirit refuses to disappear, anchored to the machinery that sustains him.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/ando-91/full.webp" width="832" height="1216" alt="Ando-91, a white armoured machine with blue plating and a red visor, lightning crackling around his clenched fists"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Lightning</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/ando-91/magnet.webp" width="832" height="1216" alt="Ando-91 in white and green armour, raising a red and green greatsword through a storm of lightning"></span>
+        <span class="name">Magnet</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Lightning</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/ando-91/battery.webp" width="832" height="1216" alt="Ando-91 in heavy dark grey armour with a green domed head, blurred by a cyan afterimage"></span>
+        <span class="name">Battery</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Lightning</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/ando-91/ion.webp" width="832" height="1216" alt="Ando-91 in dark purple armour with a horned helmet, trailing blades of pink energy"></span>
+        <span class="name">Ion</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Lightning</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/ando-91/vengeance.webp" width="832" height="1216" alt="Ando-91 in white and gold armour with wings of pink light and a halo"></span>
+        <span class="name">Vengeance</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Lightning</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/ando-91/reanimation.webp" width="832" height="1216" alt="Ando-91 in navy robes with a skull mask and a blue crest, a cyan blade at his side"></span>
+        <span class="name">Reanimation</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Lightning</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
   <section class="stage" id="s-river-daughter" data-char="river-daughter" data-name="River Daughter" data-full="The River Daughter" style="--h1-size: clamp(2.8rem, 4.7vw, 4.5rem)" hidden>
    <div class="court">
     <div class="wing outer">
@@ -1126,6 +1827,78 @@
       </button>
       <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
         <span class="plate"><img data-src="art/river-daughter/blood.webp" width="832" height="1216" alt="The River Daughter with crimson hair, crying and shouting in a dark dress streaked red, blood whipping around her hands"></span>
+        <span class="name">Blood</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
+  <section class="stage" id="s-zevkir" data-char="zevkir" data-name="Zev&#x27;kir" data-full="Zev&#x27;kir" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/zevkir/alchemy.webp" width="832" height="1216" alt="Zev&#x27;kir with crimson skin and a crimson tail, long golden hair streaming behind him"></span>
+        <span class="name">Alchemy</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/zevkir/glacier.webp" width="832" height="1216" alt="Zev&#x27;kir with pale blue skin and a crest of ice, holding a staff tipped with a crystal"></span>
+        <span class="name">Glacier</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/zevkir/mist.webp" width="832" height="1216" alt="Zev&#x27;kir in a dark kimono and a wide straw hat, riding a wave with a bladed polearm"></span>
+        <span class="name">Mist</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/zevkir/current.webp" width="832" height="1216" alt="Zev&#x27;kir with a teal tail and long pale hair, wrapped in lightning and holding a spear"></span>
+        <span class="name">Current</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/zevkir/ocean.webp" width="832" height="1216" alt="Zev&#x27;kir in gold armour and a finned crown, his deep blue tail coiled, a golden sceptre in hand"></span>
+        <span class="name">Ocean</span>
+        <span class="formula"><span class="el">Water</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Zev&#x27;kir</span> <span class="epithet">Tidecaller</span></h1>
+      <p class="lede">The merfolk of the abyssal depths have a certain savagery to them, but they acknowledge that what threatens the realm, threatens the oceans as well.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/zevkir/full.webp" width="832" height="1216" alt="Zev&#x27;kir, a blue-skinned merman with flowing dark-blue hair and a teal tail, holding a golden trident as water swirls around him"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/zevkir/slime.webp" width="832" height="1216" alt="Zev&#x27;kir with green skin and a green tail, long teal hair and a gnarled wooden staff"></span>
+        <span class="name">Slime</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/zevkir/serum.webp" width="832" height="1216" alt="Zev&#x27;kir bare-chested with frilled teal fins around his head, octopus tentacles curling about his staff"></span>
+        <span class="name">Serum</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/zevkir/mirror.webp" width="832" height="1216" alt="Zev&#x27;kir as a black and white orca merman holding a spiked, double-ended weapon"></span>
+        <span class="name">Mirror</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/zevkir/anointment.webp" width="832" height="1216" alt="Zev&#x27;kir with golden skin and a golden tail, long white hair, raising an ornate jewelled staff"></span>
+        <span class="name">Anointment</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/zevkir/blood.webp" width="832" height="1216" alt="Zev&#x27;kir as a shark with a man&#x27;s arms and torso, his jaws wide and bloodied"></span>
         <span class="name">Blood</span>
         <span class="formula"><span class="el" style="--c: var(--base)">Water</span><span class="x">×</span><span class="el">Unholy</span></span>
       </button>
@@ -1204,6 +1977,78 @@
     </div>
    </div>
   </section>
+  <section class="stage" id="s-roland" data-char="roland" data-name="Roland" data-full="Roland" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/roland/sun.webp" width="832" height="1216" alt="Roland with red skin marked in black, a blazing sun disc behind his head, in black trousers"></span>
+        <span class="name">Sun</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Earth</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/roland/myth.webp" width="832" height="1216" alt="Roland as a blue-skinned ogre with a fur mantle, pressing his fist into his palm"></span>
+        <span class="name">Myth</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Earth</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/roland/nomad.webp" width="832" height="1216" alt="Roland bare-chested in a toothed skull mask and a headband, baggy trousers, a sword strapped to his back"></span>
+        <span class="name">Nomad</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Earth</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/roland/magnet.webp" width="832" height="1216" alt="Roland in massive dark iron armour with spiked gauntlets and a fur collar"></span>
+        <span class="name">Magnet</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Earth</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/roland/slime.webp" width="832" height="1216" alt="Roland grinning from inside a towering green slime that drips over his shoulders"></span>
+        <span class="name">Slime</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Earth</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Roland</span> <span class="epithet">Geolord</span></h1>
+      <p class="lede">Born a shaman of the nomad tribes, he found his calling in the fighting pits, on bloody sand and shattered stones.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/roland/full.webp" width="832" height="1216" alt="Roland, a bearded, bare-chested brawler in a fur loincloth and iron bracers, one foot planted on a boulder with his fist raised"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Earth</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/roland/life.webp" width="832" height="1216" alt="Roland as a green-skinned horned giant in a skirt of leaves, green energy circling his raised fist"></span>
+        <span class="name">Life</span>
+        <span class="formula"><span class="el">Earth</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/roland/spore.webp" width="832" height="1216" alt="Roland as a grey stone golem overgrown with moss and mushrooms"></span>
+        <span class="name">Spore</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Earth</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/roland/moon.webp" width="832" height="1216" alt="Roland as a brown werebear with glowing eyes and claws, caught mid-stride"></span>
+        <span class="name">Moon</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Earth</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/roland/sanctuary.webp" width="832" height="1216" alt="Roland with glowing golden markings across his chest, throwing a punch that bursts into light"></span>
+        <span class="name">Sanctuary</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Earth</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/roland/grave.webp" width="832" height="1216" alt="Roland with a horned skull over his face and a ragged fur mantle, broken chains hanging from his wrists"></span>
+        <span class="name">Grave</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Earth</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
   <section class="stage" id="s-titania" data-char="titania" data-name="Titania" data-full="Titania" hidden>
    <div class="court">
     <div class="wing outer">
@@ -1270,6 +2115,78 @@
       </button>
       <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
         <span class="plate"><img data-src="art/titania/blight.webp" width="832" height="1216" alt="Titania grinning under a witch&#x27;s hat in black robes, purple flame in her hand"></span>
+        <span class="name">Blight</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
+  <section class="stage" id="s-hector" data-char="hector" data-name="Hector" data-full="Hector" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/hector/brimstone.webp" width="832" height="1216" alt="Hector in a gas mask and lab coat with his sleeves rolled, standing in clouds of yellow smoke"></span>
+        <span class="name">Brimstone</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/hector/stasis.webp" width="832" height="1216" alt="Hector in a blue suit and a bubble helmet under his lab coat, holding a syringe gun filled with green fluid"></span>
+        <span class="name">Stasis</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/hector/faerie.webp" width="832" height="1216" alt="Hector with pink hair and shimmering fairy wings, in a lab coat and pink shoes"></span>
+        <span class="name">Faerie</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/hector/battery.webp" width="832" height="1216" alt="Hector in a blue visor with a green tank on his back, aiming a syringe gun"></span>
+        <span class="name">Battery</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/hector/serum.webp" width="832" height="1216" alt="Hector grown hulking, his torn lab coat straining, both fists dripping green slime"></span>
+        <span class="name">Serum</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Hector</span> <span class="epithet">the Injector</span></h1>
+      <p class="lede">Science exists to soothe suffering; sometimes advancement requires the careful administration of pain.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/hector/full.webp" width="832" height="1216" alt="Hector, a mint-haired scientist in glasses and a long white lab coat, grinning as he raises a syringe"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/hector/spore.webp" width="832" height="1216" alt="Hector laughing with mushrooms sprouting from his hair, holding a small pot of them"></span>
+        <span class="name">Spore</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/hector/evolution.webp" width="832" height="1216" alt="Hector with insect antennae and long blue spider legs unfolding from his back"></span>
+        <span class="name">Evolution</span>
+        <span class="formula"><span class="el">Poison</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/hector/assassin.webp" width="832" height="1216" alt="Hector crouching low in his lab coat, glasses glinting, a scalpel between his fingers"></span>
+        <span class="name">Assassin</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/hector/antidote.webp" width="832" height="1216" alt="Hector in a wide white wizard&#x27;s hat and a red robe under his coat, carrying a giant orange syringe"></span>
+        <span class="name">Antidote</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/hector/blight.webp" width="832" height="1216" alt="Hector in a long black skirt and wooden sandals, purple ooze swirling around him"></span>
         <span class="name">Blight</span>
         <span class="formula"><span class="el" style="--c: var(--base)">Poison</span><span class="x">×</span><span class="el">Unholy</span></span>
       </button>
@@ -1348,6 +2265,78 @@
     </div>
    </div>
   </section>
+  <section class="stage" id="s-xyris" data-char="xyris" data-name="Xyris" data-full="Xyris" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/xyris/ritual.webp" width="832" height="1216" alt="Xyris bare-chested with a white shawl over dark skirts, a glowing red ritual circle behind him"></span>
+        <span class="name">Ritual</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Shadow</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/xyris/night.webp" width="832" height="1216" alt="Xyris in a spiked gold crown and a black suit under a feathered cloak lined in blue, dark flame in his hand"></span>
+        <span class="name">Night</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Shadow</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/xyris/ninja.webp" width="832" height="1216" alt="Xyris masked, in a white haori and dark hakama with a red sash, a sheathed sword at his hip and blue smoke trailing"></span>
+        <span class="name">Ninja</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Shadow</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/xyris/ion.webp" width="832" height="1216" alt="Xyris in black with gold shoulder armour, his long hair flying, a ball of golden lightning in his palm"></span>
+        <span class="name">Ion</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Shadow</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/xyris/mirror.webp" width="832" height="1216" alt="Xyris with pale blue butterfly wings, in a white and blue coat and white boots"></span>
+        <span class="name">Mirror</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Shadow</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Xyris</span> <span class="epithet">King of Dreams</span></h1>
+      <p class="lede">Banished from the faerie realm for crimes too dire to be recorded and too ancient to be remembered, he plots his return in the twilight between sleep and waking.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/xyris/full.webp" width="832" height="1216" alt="Xyris, a dark-skinned fae king with long navy hair and a gold circlet, in layered blue robes, glowing blue butterflies at his hands"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Shadow</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/xyris/moon.webp" width="832" height="1216" alt="Xyris as a blue werewolf trimmed in white fur, wearing a gold crown and a purple sash"></span>
+        <span class="name">Moon</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Shadow</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/xyris/assassin.webp" width="832" height="1216" alt="Xyris hooded and masked in black with a crimson-lined cloak, a dark orb floating above his hand"></span>
+        <span class="name">Assassin</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Shadow</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/xyris/dimension.webp" width="832" height="1216" alt="Xyris crowned, in pale blue and white royal robes, with blades of blue light circling him"></span>
+        <span class="name">Dimension</span>
+        <span class="formula"><span class="el">Shadow</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/xyris/vigilante.webp" width="832" height="1216" alt="Xyris in dark armour with a gold mask and gold gauntlets, glowing cyan wings spread wide"></span>
+        <span class="name">Vigilante</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Shadow</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/xyris/curse.webp" width="832" height="1216" alt="Xyris grey-skinned and white-haired with pink fairy wings, in tattered purple robes crackling with lightning"></span>
+        <span class="name">Curse</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Shadow</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
   <section class="stage" id="s-ayana" data-char="ayana" data-name="Ayana" data-full="Ayana" hidden>
    <div class="court">
     <div class="wing outer">
@@ -1420,6 +2409,78 @@
     </div>
    </div>
   </section>
+  <section class="stage" id="s-taryn" data-char="taryn" data-name="Taryn" data-full="Taryn" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/taryn/judgment.webp" width="832" height="1216" alt="Taryn in gold armour and a navy skirt with wings of flame and a halo, holding a burning sword"></span>
+        <span class="name">Judgment</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Holy</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/taryn/prism.webp" width="832" height="1216" alt="Taryn in silver plate armour behind a huge pale blue shield, a star of light at his fingertips"></span>
+        <span class="name">Prism</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Holy</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/taryn/angel.webp" width="832" height="1216" alt="Taryn in golden armour with white feathered wings and a halo, a gold shield and a long gold blade"></span>
+        <span class="name">Angel</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Holy</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/taryn/vengeance.webp" width="832" height="1216" alt="Taryn in lilac armour with jagged wings of pink light, a glowing pink sword in hand"></span>
+        <span class="name">Vengeance</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Holy</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/taryn/anointment.webp" width="832" height="1216" alt="Taryn in plate armour with a blue hood and cape, a ring of water circling him"></span>
+        <span class="name">Anointment</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Holy</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Taryn</span> <span class="epithet">Shield of Faith</span></h1>
+      <p class="lede">His devotion is not to the crown, the city, or even the church. His shield and his strength exist solely for her.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/taryn/full.webp" width="832" height="1216" alt="Taryn, a blond knight in golden armour and a blue cape, holding a tall white shield and a white banner"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Holy</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/taryn/sanctuary.webp" width="832" height="1216" alt="Taryn in gold and green armour with a purple cape, a flower-crested shield and a greatsword"></span>
+        <span class="name">Sanctuary</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Holy</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/taryn/antidote.webp" width="832" height="1216" alt="Taryn in a white hooded coat lined in crimson, hands raised in a guard as a ring of golden light turns behind him"></span>
+        <span class="name">Antidote</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Holy</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/taryn/vigilante.webp" width="832" height="1216" alt="Taryn in dark steel armour with a mask over his eyes and a crimson cape"></span>
+        <span class="name">Vigilante</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Holy</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/taryn/divine.webp" width="832" height="1216" alt="Taryn in cream robes and armour with a radiant halo behind his head, a great green and gold blade at his side"></span>
+        <span class="name">Divine</span>
+        <span class="formula"><span class="el">Holy</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/taryn/zealot.webp" width="832" height="1216" alt="Taryn in dark grey and crimson armour with a red mask over his eyes, bracing a heavy iron shield"></span>
+        <span class="name">Zealot</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Holy</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
   <section class="stage" id="s-black-knight" data-char="black-knight" data-name="Black Knight" data-full="The Black Knight" style="--h1-size: clamp(3rem, 5.6vw, 5.4rem); --lead-flex: 3; --lead-max: 600px; --lead-aspect: 1024 / 1024" hidden>
    <div class="court">
     <div class="wing outer">
@@ -1486,6 +2547,78 @@
       </button>
       <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
         <span class="plate"><img data-src="art/black-knight/evil.webp" width="832" height="1216" alt="The Black Knight in spiked black armour with red eyes, standing in crimson flame beside a huge dark sword"></span>
+        <span class="name">Evil</span>
+        <span class="formula"><span class="el">Unholy</span><span class="x">×</span><span class="el">Unholy</span></span>
+      </button>
+    </div>
+   </div>
+  </section>
+  <section class="stage" id="s-maggie" data-char="maggie" data-name="Maggie" data-full="Maggie" hidden>
+   <div class="court">
+    <div class="wing outer">
+      <button class="form" type="button" data-i="1" style="--el: var(--fire)">
+        <span class="plate"><img data-src="art/maggie/devil.webp" width="832" height="1216" alt="Maggie grinning in a ragged black robe as blue flame and smoke whirl around her"></span>
+        <span class="name">Devil</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Unholy</span><span class="x">×</span><span class="el">Fire</span></span>
+      </button>
+      <button class="form" type="button" data-i="2" style="--el: var(--ice)">
+        <span class="plate"><img data-src="art/maggie/lich.webp" width="832" height="1216" alt="Maggie in a white hooded robe, rising from a burst of blue ice crystals"></span>
+        <span class="name">Lich</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Unholy</span><span class="x">×</span><span class="el">Ice</span></span>
+      </button>
+      <button class="form" type="button" data-i="3" style="--el: var(--wind)">
+        <span class="plate"><img data-src="art/maggie/ghost.webp" width="832" height="1216" alt="Maggie in a pale green hooded robe with a wooden staff, small ghosts drifting around her"></span>
+        <span class="name">Ghost</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Unholy</span><span class="x">×</span><span class="el">Wind</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="4" style="--el: var(--lightning)">
+        <span class="plate"><img data-src="art/maggie/reanimation.webp" width="832" height="1216" alt="Maggie in a dark robe, her long white hair hiding her face, thin circles of light spinning around her"></span>
+        <span class="name">Reanimation</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Unholy</span><span class="x">×</span><span class="el">Lightning</span></span>
+      </button>
+      <button class="form" type="button" data-i="5" style="--el: var(--water)">
+        <span class="plate"><img data-src="art/maggie/blood.webp" width="832" height="1216" alt="Maggie cackling in a black robe with a crimson-lined hood, blood dripping from her fingers"></span>
+        <span class="name">Blood</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Unholy</span><span class="x">×</span><span class="el">Water</span></span>
+      </button>
+    </div>
+    <div class="throne">
+      <p class="eyebrow">Fusion forms</p>
+      <h1><span class="given">Maggie</span> <span class="epithet">Thorncursed</span></h1>
+      <p class="lede">The bearer of a lethal magic that is doomed to take her life, she turned to dark bargains and fetid concoctions to prolong her while she seeks the solution to mortality.</p>
+      <button class="form lead" type="button" data-i="0" style="--el: var(--base)">
+        <span class="plate"><img data-src="art/maggie/full.webp" width="832" height="1216" alt="Maggie, a white-haired old woman in a dark blue hooded robe, arms spread as crimson thorned vines coil around her"></span>
+        <span class="name">Base form</span>
+        <span class="formula"><span class="el">Unholy</span></span>
+      </button>
+    </div>
+    <div class="wing inner">
+      <button class="form" type="button" data-i="6" style="--el: var(--earth)">
+        <span class="plate"><img data-src="art/maggie/grave.webp" width="832" height="1216" alt="Maggie hunched in a navy hooded robe, carrying a staff with a lit lantern, blue wisps beside her"></span>
+        <span class="name">Grave</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Unholy</span><span class="x">×</span><span class="el">Earth</span></span>
+      </button>
+      <button class="form" type="button" data-i="7" style="--el: var(--poison)">
+        <span class="plate"><img data-src="art/maggie/blight.webp" width="832" height="1216" alt="Maggie with green skin in a wide witch&#x27;s hat, thorny green vines winding around her and her staff"></span>
+        <span class="name">Blight</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Unholy</span><span class="x">×</span><span class="el">Poison</span></span>
+      </button>
+    </div>
+    <div class="wing outer">
+      <button class="form" type="button" data-i="8" style="--el: var(--shadow)">
+        <span class="plate"><img data-src="art/maggie/curse.webp" width="832" height="1216" alt="Maggie in a purple hooded cloak, casting pink magic that spirals around her"></span>
+        <span class="name">Curse</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Unholy</span><span class="x">×</span><span class="el">Shadow</span></span>
+      </button>
+      <button class="form" type="button" data-i="9" style="--el: var(--holy)">
+        <span class="plate"><img data-src="art/maggie/zealot.webp" width="832" height="1216" alt="Maggie in a black and white nun&#x27;s habit, pulling a thorned crimson vine taut between her hands"></span>
+        <span class="name">Zealot</span>
+        <span class="formula"><span class="el" style="--c: var(--base)">Unholy</span><span class="x">×</span><span class="el">Holy</span></span>
+      </button>
+      <button class="form" type="button" data-i="10" style="--el: var(--unholy)">
+        <span class="plate"><img data-src="art/maggie/evil.webp" width="832" height="1216" alt="Maggie turned young and laughing in a black robe, wrapped in red thorned rings and swirling red magic"></span>
         <span class="name">Evil</span>
         <span class="formula"><span class="el">Unholy</span><span class="x">×</span><span class="el">Unholy</span></span>
       </button>
